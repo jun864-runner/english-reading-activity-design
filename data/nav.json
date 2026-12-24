@@ -1,0 +1,84 @@
+{
+  "groups": [
+    {
+      "title": "开始看",
+      "items": [
+        {
+          "title": "先看这张地图",
+          "path": "content/00-guide.md",
+          "tag": "3分钟"
+        }
+      ]
+    },
+    {
+      "title": "第一部分 过程与测评",
+      "items": [
+        {
+          "title": "1 读前活动",
+          "path": "content/01-pre-reading.md",
+          "tag": "开胃"
+        },
+        {
+          "title": "2 读中活动",
+          "path": "content/02-while-reading.md",
+          "tag": "核心"
+        },
+        {
+          "title": "3 读后活动",
+          "path": "content/03-post-reading.md",
+          "tag": "输出"
+        },
+        {
+          "title": "4 阅读测评",
+          "path": "content/04-assessment.md",
+          "tag": "教学评"
+        }
+      ]
+    },
+    {
+      "title": "第二部分 思维培养",
+      "items": [
+        {
+          "title": "5 思维与思维品质",
+          "path": "content/05-thinking.md",
+          "tag": "升级"
+        },
+        {
+          "title": "6 提问与追问",
+          "path": "content/06-questioning.md",
+          "tag": "最常用"
+        }
+      ]
+    },
+    {
+      "title": "第三部分 模式与案例",
+      "items": [
+        {
+          "title": "7 五种模式与案例",
+          "path": "content/07-models-cases.md",
+          "tag": "进阶"
+        }
+      ]
+    },
+    {
+      "title": "落地",
+      "items": [
+        {
+          "title": "8 带班带娃速用卡",
+          "path": "content/08-home-kit.md",
+          "tag": "可打印"
+        }
+      ]
+    },
+    {
+      "title": "附",
+      "items": [
+        {
+          "title": "来源与边界",
+          "path": "content/09-source.md",
+          "tag": "说明"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "mark": "动",
+  "kicker": "FLTRP READING SERIES · 02",
+  "title": "英语阅读教学活动设计（拆书）",
+  "subtitle": "陈则航、邹敏 · 外语教学与研究出版社 · 2023",
+  "description": "把外研社《英语阅读教学活动设计》拆成可查活动库：读前/读中/读后、阅读测评、思维培养、提问追问与五种模式，附老师与二娃妈妈速用卡。",
+  "color": "#b06a30",
+  "stats": [
+    "10 张拆解页",
+    "外研社 · 英语阅读教学",
+    "Markdown + Mermaid",
+    "简单易懂"
+  ],
+  "hero": {
+    "eyebrow": "拆书实验室 · 英语独立教师 + 二娃妈妈",
+    "title": "一节课每个环节，到底做什么活动？",
+    "lead": "陈则航、邹敏《英语阅读教学活动设计》白话拆书：读前怎么开胃、读中怎么看懂、读后怎么说出来，怎么提问才不只是「对不对」。",
+    "meta": [
+      "<strong>10</strong> 张拆解页",
+      "原书 <strong>12</strong> 章",
+      "<strong>可查活动</strong>清单",
+      "<strong>可打印</strong>速用卡"
+    ]
+  },
+  "cards": [
+    {
+      "kicker": "00 · 地图",
+      "title": "先看这张地图",
+      "desc": "三部分十二章一页看懂，直接按环节查。",
+      "href": "content/00-guide.md"
+    },
+    {
+      "kicker": "01 · 读前",
+      "title": "背景·兴趣·预测",
+      "desc": "KWL、语义图、设难题、看图猜，6+4 种开胃活动。",
+      "href": "content/01-pre-reading.md"
+    },
+    {
+      "kicker": "02 · 读中",
+      "title": "表层·推断·策略",
+      "desc": "信息转换、猜词线索、做标记与做评注。",
+      "href": "content/02-while-reading.md"
+    },
+    {
+      "kicker": "03 · 读后",
+      "title": "评价·拓展·应用",
+      "desc": "用句型说回应，再连接到生活与输出。",
+      "href": "content/03-post-reading.md"
+    },
+    {
+      "kicker": "06 · 提问",
+      "title": "提问与追问",
+      "desc": "四分类、三层次、六顶思维帽、六大追问句。",
+      "href": "content/06-questioning.md"
+    },
+    {
+      "kicker": "08 · 速用",
+      "title": "带班带娃速用卡",
+      "desc": "20 分钟流程 + 三层提问清单，可打印。",
+      "href": "content/08-home-kit.md"
+    }
+  ],
+  "mermaid": "flowchart LR\n  A[读前活动] --> B[读中活动]\n  B --> C[读后活动]\n  D[阅读测评 贯穿] --> B\n  E[提问与追问 贯穿] --> A\n  E --> C\n  B --> F[思维品质]\n  F --> G[五种教学模式 / 案例]",
+  "homeNote": "<strong>写给谁：</strong>独立英语老师和二娃妈妈。原书是高校阅读教学的活动库，本站把活动名、步骤和英文问句整理成白话速查；「落地建议」为我们的改写，与原书区分。",
+  "sidebarFoot": "基于本地 EPUB 正文核对整理<br>原书仅本地保留，不入库",
+  "footer": "拆书实验室 · 《英语阅读教学活动设计》白话拆解 · 版权归原作者及外研社所有 · <a href=\"#/all\">全部页面</a>",
+  "defaultPage": ""
+}
